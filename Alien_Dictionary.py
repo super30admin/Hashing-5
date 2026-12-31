@@ -35,7 +35,7 @@ class Solution:
         queue = deque()
         result = []
         # Add all characters with zero indegree to the queue
-        for key in dict:
+        for key in letterdict:
             if indegree[(ord(key) - ord('a'))] == 0:
                 queue.append(key)
         # Perform BFS topological sorting
